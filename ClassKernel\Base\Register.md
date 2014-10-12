@@ -102,7 +102,7 @@ Register::callEvent('event_name', $parameters);
 #### List of events inside of Register
 Detailed information about events in Register can be fount in that document:
 
-[Register events](/doc/Events.md#register-events "Register events")
+[Register events](https://github.com/chajr/class-kernel/wiki/Events)
 
 ### Tracing
 The same way we enable tracing. You can use `initialize` to detect that class
