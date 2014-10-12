@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 ### Added
 * Add is magic method [issue #18](https://github.com/chajr/class-kernel/issues/18)
 * compare objects [issue #13](https://github.com/chajr/class-kernel/issues/13)
+* Documentation change [issue #20](https://github.com/chajr/class-kernel/issues/20)
 
 ## 0.1.2 - 2014-10-10
 
