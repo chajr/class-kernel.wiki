@@ -1,1 +1,6 @@
-Welcome to the class-kernel wiki!
+Welcome to the ClassKernel wiki!
+
+# Documentation
+
+# Changelog
+
