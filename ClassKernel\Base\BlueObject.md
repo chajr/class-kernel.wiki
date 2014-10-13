@@ -107,6 +107,49 @@ To set data sa null we can use `clearData` method and give key as attribute and
 `$_DATA` array. Just use `unset` keyword.  
 In both cases data will be saved as original data.
 
+### Data validation on set
+Object has special ability to validate data before set in into object. Rules to
+comparison are stored in special variable `$_validationRules` as pair  
+key name => comparison rule (both of them are regular expression).  
+Because rule key is regular expression you can validate some group of keys depend
+of their names. Data you want to put into object is checked with regular expression
+by `preg_match` function and if that function return `true` data wil be inserted
+into object. Otherwise in object error list will appear error information with
+**validation_mismatch** message:
+
+```php
+array(1) {
+  [0]=>
+  array(4) {
+    ["message"]=>
+    string(19) "validation_mismatch"
+    ["key"]=>
+    string(12) "key_name"
+    ["data"]=>
+    type and value of data
+    ["rule"]=>
+    string(11) "regular expression used to check"
+  }
+}
+```
+
+Methods used to handle validation rules:
+* **putValidationRule** - add validation rule to list
+  * **$ruleKey** - key regular expression or array of rules
+  * **$ruleValue** - rule regular expression or `null` if first parameter is array (_default is null_)
+* **destroyValidationRule** - remove validation rule for given key
+* **returnValidationRule** - return all rules or rule for given key
+
+Example of rules in `$_validationRules` array:
+
+```php
+$_validationRules = [
+    "#^test_[\w]+#" => "#^[\d]{2}$#"
+    "#[\w]+_new$#" => "#^[a-z]+$#"
+    "#special_key#" => "#^[a-z]+$#"
+]
+```
+
 Original Data usage
 --------------
 When we give data in method constructor we have access to special Object ability
