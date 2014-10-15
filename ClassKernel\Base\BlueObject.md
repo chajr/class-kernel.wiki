@@ -35,6 +35,10 @@ where we give data to set as **data** key (array or string) and second with data
 **type** (_json_, _xml_, _simple_xml_, _serialized_). Default type is `array`.  
 Data given in that way into object automatically is treat as original data.
 
+**Do not store data with keyword** `data` **that will cause some problems**  
+In constructor `data` keyword is used to recognize that given array is list of data or data with specified type.  
+In magic methods `data` cannot be used because there are some specials methods like `getData` or `setData` that wont return correct value in that case.
+
 ```php
 $object = new Object([
     'data' => [
