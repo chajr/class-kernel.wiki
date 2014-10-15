@@ -88,7 +88,7 @@ $object->setVariableKey('some data to set');
 
 Add data in that way wil set object as changed and if there was some data at key
 we set new data, that data will be copied into original data array and can be
-accessible by `getOriginalData` method.
+accessible by `returnOriginalData` method.
 
 ### Get Data
 To access data we have similar ways to set data. We can use magical `get*` methods
@@ -166,14 +166,15 @@ key was changed.
 
 ### Get original Data
 When we call some destructive methods on some key, data before change will be copied
-into original data. To access that data before change we use `getOriginalData`
+into original data. To access that data before change we use `returnOriginalData`
 method with giving key name as attribute
 
 ### Restore Data
 So if we store original data we can also restore data into `$_DATA` array. We can
 restore data for single key or for whole `$_DATA` array.  
 To restore data for whole object use `restoreData` method and for single key the
-same method but with key as method attribute.
+same method but with key as method attribute.  
+You can also use magic `restore*` method to restore data for given key.
 
 ### Replace Data
 Also we have ability to set current data as original data. To do that just use
@@ -250,11 +251,11 @@ Object on which we call merge method.
 Object errors
 --------------
 Object has build in simple error handling. All errors are stored inside of `$_errorsList`
-variable as array. To check that Object has errors just call `hasErrors` method
+variable as array. To check that Object has errors just call `checkErrors` method
 that will return `true` if there was some error in object.  
-To return list of errors from object call `getObjectError` method. That method has
+To return list of errors from object call `returnObjectError` method. That method has
 one optional parameter that is error key (to return some concrete error).  
-Also we can clear object error or single error using `clearObjectError` method.
+Also we can clear object error or single error using `removeObjectError` method.
 Without parameter will clear all errors and with key only error for given key.
 
 ### Possible errors
@@ -291,7 +292,7 @@ extending.
 
 * **initializeObject** - is called at beginning of constructor and take as parameter all options (_as reference_)
 * **afterInitializeObject** - is called at end of constructor and loaded data (has no parameters)
-* **_prepareData** - is protected method lunched before export data or get data by `getData` or `getOriginalData` methods
+* **_prepareData** - is protected method lunched before export data or get data by `getData` or `returnOriginalData` methods
 on two last examples can have `$key` parameter that is key name for data to return.
 
 Some usable methods
