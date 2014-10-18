@@ -312,8 +312,7 @@ will use method `unsetData` to remove value
 * **returnSeparator** - return current set separator for return data as string
 * **toArray** - return object attributes as array
 * **traveler** - allow to change data inside of object by using method or function
-  * **$method** - name of method or function to change data
+  * **$function** - accepted by `call_user_func_array` callback, can be array of `object, method`, string with `object::method`, function name or lambda function
   * **$methodAttributes** - some additional attributes for method or function
   * **$data** - data to change, if null use object data (_default is null_)
-  * **$function** - if true call `$method` attribute as function (_default is false_)
   * **$recursive** - change data even in associative array if true (_default is false_)
