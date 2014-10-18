@@ -157,6 +157,12 @@ $_validationRules = [
 Data preparation
 --------------
 
+### Set change list
+
+### Set data with changes
+
+### Return data with changes
+
 Original Data usage
 --------------
 When we give data in method constructor we have access to special Object ability
