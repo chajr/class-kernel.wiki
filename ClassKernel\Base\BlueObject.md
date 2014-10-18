@@ -154,6 +154,9 @@ $_validationRules = [
 ]
 ```
 
+Data preparation
+--------------
+
 Original Data usage
 --------------
 When we give data in method constructor we have access to special Object ability
