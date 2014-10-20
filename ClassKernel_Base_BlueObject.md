@@ -156,12 +156,36 @@ $_validationRules = [
 
 Data preparation
 --------------
+Another special ability of Object is prepare data before _set_ and _get_ to and
+from object. As above we have two special arrays that store regular expression
+to find key to set changes (and methods to set/unset rules in that array) and
+functions/methods or lambda functions to change data.
 
 ### Set change list
+To manipulate change data rules we can use this methods:  
+* **putPreparationCallback** - allow to set rule for data change before add to object  
+Method gets two parameters, first is rule key (or array of rules), second is an callable
+acceptable by `call_user_func_array` function
+* **destroyPreparationCallback** - allow to remove all rules or that with given key
+* **returnPreparationCallback** - return list of all rules, or value for given rule key
+* **putReturnCallback** - allow to set rule for data change before return from object  
+Method gets two parameters, first is rule key (or array of rules), second is an callable
+acceptable by `call_user_func_array` function
+* **destroyReturnCallback** - allow to remove all rules or that with given key
+* **returnReturnCallback** - return list of all rules, or value for given rule key
 
-### Set data with changes
+Example of data change rule with lambda function:
+```php
+$testObject->putReturnCallback([
+    '#^test_[\w]+#' => function ($key, $value) {
+        return $value . ' - changed';
+    }
+]);
+```
 
-### Return data with changes
+### Get or et data with changes
+After set up rules, all data matched with data key, will be changed by given
+function/method.
 
 Original Data usage
 --------------

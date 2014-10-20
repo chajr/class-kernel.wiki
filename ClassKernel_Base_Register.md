@@ -69,8 +69,10 @@ Objects information
 --------------
 To get information about called objects we can use two methods `getRegisteredObjects`
 and `getClassCounter`.  
+`getRegisteredObjects` return instances or singletons `ReflectionClass` or one instance
+if as parameter of method we will give singleton code.
 
-* **getRegisteredObjects** - will return list of called singletons with their namespaces and codes
+* **getRegisteredObjects** - will return list of called singletons `ReflectionClass` instances
 * **getClassCounter** - will return how many times class was called as object (for normal and singletons objects)
 
 Object errors
