@@ -7,7 +7,11 @@ All notable changes to this project will be documented in this file.
 * Implement default PHP interfaces [issue #27](https://github.com/chajr/class-kernel/issues/27)
 * method naming changes [issue #25](https://github.com/chajr/class-kernel/issues/25)
   changed methods naming:
-  * **** to ****
+  * **getObjectError** to **returnObjectError**
+  * **getOriginalData** to **returnOriginalData**
+  * **hasDataChanged** to **dataChanged**
+  * **hasErrors** to **checkErrors**
+  * **clearObjectError** to **removeObjectError**
 * data preparation [issue #21](https://github.com/chajr/class-kernel/issues/21)
 * Add is magic method [issue #15](https://github.com/chajr/class-kernel/issues/15)
 * More details about called objects [issue #14](https://github.com/chajr/class-kernel/issues/14)
