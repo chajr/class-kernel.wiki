@@ -3,9 +3,9 @@ Welcome to the ClassKernel wiki!
 # Documentation
 
 * [ClassKernel\Base\BlueObject](https://github.com/chajr/class-kernel/wiki/ClassKernel_Base_BlueObject "BlueObject and Object")
-* [ClassKernel\Base\Register](https://github.com/chajr/class-kernel/doc/ClassKernel_Base_Register "Register")
-* [ClassKernel\Data\Xml](https://github.com/chajr/class-kernel/doc/ClassKernel_Data_Xml "Xml")
-* [Events](https://github.com/chajr/class-kernel/doc/Events "Events")
+* [ClassKernel\Base\Register](https://github.com/chajr/class-kernel/wiki/ClassKernel_Base_Register "Register")
+* [ClassKernel\Data\Xml](https://github.com/chajr/class-kernel/wiki/ClassKernel_Data_Xml "Xml")
+* [Events](https://github.com/chajr/class-kernel/wiki/Events "Events")
 
 # Changelog
 
