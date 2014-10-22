@@ -154,6 +154,13 @@ $_validationRules = [
 ]
 ```
 
+### Use Object as array
+`Object` class use [ArrayAccess](http://php.net/manual/en/class.arrayaccess.php)
+and [Iterator](http://pl1.php.net/manual/en/class.iterator.php)
+PHP interfaces, so you can use that class as array.  
+Of course array methods implementation takes into account all methods to validate
+data and change data when try to get or set data into object.
+
 Data preparation
 --------------
 Another special ability of Object is prepare data before _set_ and _get_ to and
