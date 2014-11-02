@@ -1,6 +1,12 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.2.1 - 2014-10-27
+
+### Fixed
+* change all data with getData [issue #26](https://github.com/chajr/class-kernel/issues/26)
+* getData with null key [issue #32](https://github.com/chajr/class-kernel/issues/32)
+
 ## 0.2.0 - 2014-10-22
 
 ### Added
