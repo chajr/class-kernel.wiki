@@ -88,7 +88,9 @@ $object->setVariableKey('some data to set');
 
 Add data in that way wil set object as changed and if there was some data at key
 we set new data, that data will be copied into original data array and can be
-accessible by `returnOriginalData` method.
+accessible by `returnOriginalData` method.  
+**Data will be set up, or changed only if given value is different (compare by** `!==` **operator)
+than value stored on given key**
 
 ### Get Data
 To access data we have similar ways to set data. We can use magical `get*` methods
