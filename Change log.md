@@ -1,6 +1,16 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.2.3 - 2014-11-08
+
+### Fixed
+* hasData error [issue #39](https://github.com/chajr/class-kernel/issues/39)
+
+## 0.2.2 - 2014-11-04
+
+### Fixed
+* set data with check [issue #11](https://github.com/chajr/class-kernel/issues/11)
+
 ## 0.2.1 - 2014-10-27
 
 ### Fixed
