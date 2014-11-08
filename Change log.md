@@ -31,10 +31,6 @@ All notable changes to this project will be documented in this file.
 * data preparation [issue #21](https://github.com/chajr/class-kernel/issues/21)
 * Add is magic method [issue #15](https://github.com/chajr/class-kernel/issues/15)
 * More details about called objects [issue #14](https://github.com/chajr/class-kernel/issues/14)
-* compare objects [issue #13](https://github.com/chajr/class-kernel/issues/13)
-* set data with check [issue #11](https://github.com/chajr/class-kernel/issues/11)
-
-### Added
 * Add is magic method [issue #18](https://github.com/chajr/class-kernel/issues/18)
 * compare objects [issue #13](https://github.com/chajr/class-kernel/issues/13)
 * Documentation change [issue #20](https://github.com/chajr/class-kernel/issues/20)
