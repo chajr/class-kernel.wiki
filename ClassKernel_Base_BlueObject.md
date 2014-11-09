@@ -204,7 +204,8 @@ change key value will copy value given in constructor to special array `$_origin
 so that data won't be loosed and we can access to that data with special methods.  
 To check that data was changed in object call `hasDataChanged` that will return
 `true` if data was changed or use `keyDataChanged` to check that data for given
-key was changed.
+key was changed.  
+If data was not stored in originalData table and will be removed `keyDataChanged` will return `false`.
 
 ### Get original Data
 When we call some destructive methods on some key, data before change will be copied
