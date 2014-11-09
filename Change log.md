@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.2.5 - 2014-11-09
+
+### Fixed
+* keyDataChanged fix (fixed comparation between data set up in DATA array and data stored in originalDATA)
+
 ## 0.2.3 & 0.2.4 - 2014-11-08
 
 ### Fixed
