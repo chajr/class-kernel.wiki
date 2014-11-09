@@ -192,7 +192,7 @@ $testObject->putReturnCallback([
 ]);
 ```
 
-### Get or et data with changes
+### Get or set data with changes
 After set up rules, all data matched with data key, will be changed by given
 function/method.
 
