@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.2.6 - 2014-11-10
+
+### Fixed
+* array_key_exist in _arrayToXml error [issue #44](https://github.com/chajr/class-kernel/issues/44)
+
 ## 0.2.5 - 2014-11-09
 
 ### Fixed
