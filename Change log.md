@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.2.7 - 2014-11-19
+
+### Fixed
+* DataReturn callback error on getData [issue #46](https://github.com/chajr/class-kernel/issues/46)
+
 ## 0.2.6 - 2014-11-10
 
 ### Fixed
