@@ -1,40 +1,41 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
-## 0.2.7 - 2014-11-19
+## 0.2.9 - 2014-11-29
+### Fixed
+* object creation fix [issue #52](https://github.com/chajr/class-kernel/issues/52)
 
+## 0.2.8 - 2014-11-21
+### Fixed
+* Data preparation in __constructor [issue #48](https://github.com/chajr/class-kernel/issues/48)
+
+## 0.2.7 - 2014-11-19
 ### Fixed
 * DataReturn callback error on getData [issue #46](https://github.com/chajr/class-kernel/issues/46)
 
 ## 0.2.6 - 2014-11-10
-
 ### Fixed
 * array_key_exist in _arrayToXml error [issue #44](https://github.com/chajr/class-kernel/issues/44)
 
 ## 0.2.5 - 2014-11-09
-
 ### Fixed
 * keyDataChanged fix (fixed comparation between data set up in DATA array and data stored in originalDATA)
 
 ## 0.2.3 & 0.2.4 - 2014-11-08
-
 ### Fixed
 * hasData error [issue #39](https://github.com/chajr/class-kernel/issues/39)
 * solved some problems with versioning (final version set to **0.2.4**)
 
 ## 0.2.2 - 2014-11-04
-
 ### Fixed
 * set data with check [issue #11](https://github.com/chajr/class-kernel/issues/11)
 
 ## 0.2.1 - 2014-10-27
-
 ### Fixed
 * change all data with getData [issue #26](https://github.com/chajr/class-kernel/issues/26)
 * getData with null key [issue #32](https://github.com/chajr/class-kernel/issues/32)
 
 ## 0.2.0 - 2014-10-22
-
 ### Added
 * Implement default PHP interfaces [issue #27](https://github.com/chajr/class-kernel/issues/27)
 * method naming changes [issue #25](https://github.com/chajr/class-kernel/issues/25)
@@ -53,17 +54,14 @@ All notable changes to this project will be documented in this file.
 * set data with check [issue #11](https://github.com/chajr/class-kernel/issues/11)
 
 ## 0.1.2 - 2014-10-10
-
 ### Fixed
 * unserialize BlueObject [issue #22](https://github.com/chajr/class-kernel/issues/22)
 
 ## 0.1.1 - 2014-10-06
-
 ### Fixed
 * _setClassCounter undefined index [issue #16](https://github.com/chajr/class-kernel/issues/16)
 
 ## 0.1.0 - 2014-10-05
-
 ### Added
 * First release
 * Xml object refactor [issue #1](https://github.com/chajr/class-kernel/issues/1)
