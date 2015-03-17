@@ -1,6 +1,31 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.3.0 - 2015-03-17
+### Added
+* Add unit tests [issue #58](https://github.com/chajr/class-kernel/issues/58) and [issue #7](https://github.com/chajr/class-kernel/issues/7)
+* Insert different data format after creation [issue #54](https://github.com/chajr/class-kernel/issues/54)
+* *Data methods rebuild [issue #51](https://github.com/chajr/class-kernel/issues/51)
+* Data preparation in __constructor [issue #53](https://github.com/chajr/class-kernel/issues/35)
+* Serialize by Zend\Serialize [issue #33](https://github.com/chajr/class-kernel/issues/33)
+* CSV format support [issue #31](https://github.com/chajr/class-kernel/issues/31)
+* Allow to turn on/off validation [issue #28](https://github.com/chajr/class-kernel/issues/28)
+* Improve data validation [issue #24](https://github.com/chajr/class-kernel/issues/24)
+* Created collection class [issue #4](https://github.com/chajr/class-kernel/issues/4) **(for now its not fully implemented)**
+* Applied [Travis CI](https://travis-ci.com/) support for automatic tests
+* Added **_beforeInitializeObject** method for BlueObject and Collection
+* Added **destroy** magic method
+* Allow to give closure for __is*__ and __not*__ magic methods
+* Added INI files handling
+* Allow to give many validation rules for one key (not only regular expression)
+
+### Fixed
+* Data preparation in __constructor [issue #48](https://github.com/chajr/class-kernel/issues/48)
+* Data preparatnion lunch when its disabled [issue #47](https://github.com/chajr/class-kernel/issues/47)
+* Fixed Register
+* Fixed serialize skip objects
+
+
 ## 0.2.9 - 2014-11-29
 ### Fixed
 * object creation fix [issue #52](https://github.com/chajr/class-kernel/issues/52)
