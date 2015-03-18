@@ -28,7 +28,7 @@ $objectData = Register::getObject(
 );
 ```
 
-Method has two arguments:
+Method has three arguments:
 
 1. **$name** - that is class namespace, or class name if not using namespaces
 2. **$args** - that is an `__constructor` argument or array of arguments (_only one argument is passed into created object_)
