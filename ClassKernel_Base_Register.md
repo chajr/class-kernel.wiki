@@ -32,6 +32,7 @@ Method has two arguments:
 
 1. **$name** - that is class namespace, or class name if not using namespaces
 2. **$args** - that is an `__constructor` argument or array of arguments (_only one argument is passed into created object_)
+3. **$getReflection** - its boolean parameter that allow to return object reflection instance. By default its set on `false`
 
 ### Singleton object
 To handle singletons (object will be stored into Register memory) use `getSingleton`
