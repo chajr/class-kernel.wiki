@@ -1,6 +1,12 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.3.1 - 2015-04-20
+### Added
+* Array merge with intiger key replacement [issue #63](https://github.com/chajr/class-kernel/issues/63)
+### Fixed
+* Fix collection [issue #65](https://github.com/chajr/class-kernel/issues/65)
+
 ## 0.3.0 - 2015-03-17
 ### Added
 * Add unit tests [issue #58](https://github.com/chajr/class-kernel/issues/58) and [issue #7](https://github.com/chajr/class-kernel/issues/7)
