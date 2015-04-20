@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 ## 0.3.1 - 2015-04-20
 ### Added
 * Array merge with intiger key replacement [issue #63](https://github.com/chajr/class-kernel/issues/63)
+
 ### Fixed
 * Fix collection [issue #65](https://github.com/chajr/class-kernel/issues/65)
 
